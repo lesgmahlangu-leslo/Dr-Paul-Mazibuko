@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Paul Mazibuko",
+  "description": "Professional website for Dr. Paul Mazibuko - Lead Pastor, Author, and Counsellor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

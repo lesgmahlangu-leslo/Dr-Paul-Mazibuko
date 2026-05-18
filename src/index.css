@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  --color-brand-primary: #52A7CC;
+  --color-brand-secondary: #A5D4DC;
+  --color-brand-neutral: #F2F4F8;
+  --color-brand-text: #575757;
+  --color-brand-alt: #9BA8A8;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-brand-text bg-white antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-brand-text;
+  }
+}
+
+.scroll-down-indicator {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.mask-oval {
+  mask-image: radial-gradient(circle, black 100%, transparent 100%);
+}
+
+.markdown-body {
+  @apply text-inherit;
+}
